@@ -1,7 +1,6 @@
 import 'package:classwork_3/app.dart';
-
 import 'package:material_ui/material_ui.dart';
 
-void main(){
-  runApp(MyApp());
+void main() {
+  runApp(const MyApp());
 }

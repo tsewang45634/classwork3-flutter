@@ -1,8 +1,4 @@
-
-
 import 'package:classwork_3/pages/dashboard_page.dart';
-
-
 import 'package:material_ui/material_ui.dart';
 
 class MyApp extends StatelessWidget {
@@ -10,10 +6,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       debugShowCheckedModeBanner: false,
-          home:DashboardPage(),
-
+      home: DashboardPage(),
     );
   }
 }
